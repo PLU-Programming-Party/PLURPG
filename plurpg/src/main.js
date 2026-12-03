@@ -1,4 +1,5 @@
 import kaplay from "kaplay";
+import { missedConnectionScene } from "./missed_connection";
 // import "kaplay/global"; // uncomment if you want to use without the k. prefix
 
 const k = kaplay();
@@ -13,7 +14,7 @@ function addWelcomeText() {
     return txt;
 }
 
-addWelcomeText();
+//addWelcomeText();
 
 //loadSprite("mark", "assets/sprites/mark.png");
 k.loadSprite("Skimage", "sprites/Skimage.png");
@@ -201,8 +202,9 @@ scene("game", () => {
       berk.hp -= 10;
     }
   })
-  
+  missedConnectionScene(k)
 });
+
 
 k.go("game")
 
